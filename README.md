@@ -1,3 +1,3 @@
-# Flight Price Engine
+# Flight
 
-This project analyzes historical flight prices and recommends whether to BOOK NOW or WAIT.
+Flight price recommendation engine
